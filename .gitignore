@@ -3,6 +3,14 @@ __pycache__/
 .pytest_cache/
 save_canguro2026.json
 save_canguro2026.json.tmp
+papa_config.json
+papa_config.json.tmp
+audit_log.jsonl
+pending_alerts.json
+pending_alerts.json.tmp
+solana_keypair.json
+.active_attempt.json
+.active_attempt.json.tmp
 log.txt
 diplomas/
 tmp_screenshots/

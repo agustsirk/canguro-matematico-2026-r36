@@ -1,0 +1,16 @@
+{
+  "papa_pin": ["UP", "UP", "DOWN", "DOWN", "L1", "R1"],
+  "modo_blindado": true,
+  "barajar_preguntas": true,
+  "whatsapp_phone": "5215512345678",
+  "callmebot_apikey": "",
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "webhook_url": "",
+  "notify_on_start": true,
+  "notify_on_abandon": true,
+  "notify_on_finish": true,
+  "solana_enabled": true,
+  "solana_cluster": "devnet",
+  "solana_rpc_url": ""
+}

@@ -199,7 +199,13 @@ class PantallaExamen(PantallaBase):
             self.feedback_timer = max(0.0, self.feedback_timer - dt)
 
         if self.sesion is not None and not self.review_mode and not self.sesion.finished:
+            prev_sec = int(self.sesion.elapsed_sec)
             self.sesion.elapsed_sec += dt
+            idx = self.sesion.index
+            self.sesion.question_times[idx] = self.sesion.question_times.get(idx, 0.0) + dt
+            # Checkpoint cada 5s para detectar cierre abrupto / apagado de consola
+            if int(self.sesion.elapsed_sec) // 5 != prev_sec // 5:
+                self.app.checkpoint_sesion_activa(self.sesion)
             if self.sesion.mode == "simulacro" and self.sesion.remaining_sec <= 0.0:
                 self._finalizar_examen()
 
@@ -217,10 +223,7 @@ class PantallaExamen(PantallaBase):
     def _finalizar_examen(self) -> None:
         if self.sesion is None:
             return
-        self.sesion.finished = True
-        res = self.sesion.compute_result()
-        new_ach = self.app.progreso.registrar_resultado(res)
-        self.app.mostrar_resultados(res, new_ach)
+        self.app.finalizar_sesion(self.sesion)
 
     def _handle_scratch_input(self, frame: InputFrame) -> None:
         assert self.sesion is not None

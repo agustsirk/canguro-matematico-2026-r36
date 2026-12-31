@@ -144,22 +144,23 @@ class PantallaPortada(PantallaBase):
         ui.draw_medalla(surf, cover.x + 88, 206, 26, (252, 202, 48), (186, 122, 16))
         ui.draw_medalla(surf, cover.x + 524, 206, 26, (198, 212, 232), (108, 126, 152))
 
-        # Tarjeta de Perfil Activo + Progreso
+        # Tarjeta de Perfil Activo + Progreso + $CANG
         prof = self.app.progreso.perfil_activo
         solved = len(prof.get("solved_uids", []))
         stars = int(prof.get("stars", 0))
-        streak = int(prof.get("best_streak", 0))
+        cang = self.app.seguridad.saldo_cang(str(prof["id"]))
         lv_obj = self.app.banco.get_level(str(prof.get("last_level", "ecolier_4")))
+        blind_tag = " · BLINDADO" if self.app.seguridad.modo_blindado else ""
 
         pbar = pygame.Rect(cover.x + 36, 332, 540, 56)
         ui.draw_card(surf, pbar, (254, 254, 255), theme["cover_trim"], 2, 12)
         p_txt = ui.font(16, bold=True).render(
-            f"◀  Perfil: {prof['name']} ({prof['grade']})  ▶",
+            f"◀  Perfil: {prof['name']} ({prof['grade']}){blind_tag}  ▶",
             True,
             theme["cover_accent"],
         )
         m_txt = ui.font(13, bold=True).render(
-            f"Resueltos: {solved}/264   ·   ★ {stars}   ·   Mejor Racha: {streak}   ·   Nivel: {lv_obj.title}",
+            f"Resueltos: {solved}/264   ·   ★ {stars}   ·   {cang} $CANG   ·   Nivel: {lv_obj.title}",
             True,
             theme["ink"],
         )
@@ -173,6 +174,8 @@ class PantallaPortada(PantallaBase):
             lbl = base_lbl
             if key == "practica":
                 lbl = f"Aventura Práctica ({lv_obj.title} · {lv_obj.count} retos)"
+                if self.app.seguridad.modo_blindado:
+                    lbl += " [PIN]"
             is_sel = idx == self.sel
             bg = theme["cover_accent"] if is_sel else (254, 254, 255)
             fg = (255, 255, 255) if is_sel else theme["ink"]

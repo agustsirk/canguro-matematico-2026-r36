@@ -2,53 +2,47 @@
 
 Cuaderno interactivo de Olimpiada con los **10 exámenes oficiales de Canguro Matemático 2026 (KSF 2026)** —desde **1° de primaria hasta 11° año** (**264 problemas reales** con sus ilustraciones originales y claves oficiales)— construido en **Python 3 + Pygame (POO)** para la pantalla cuadrada **720×720 IPS** de la consola **R36 Ultra (ArkOS)**.
 
-## ¿Qué incluye este Cuaderno de Olimpiada?
+## ¿Qué incluye?
 
 - **Los 10 Niveles Oficiales KSF 2026 (264 problemas con sus figuras originales):**
-  - **Pre-Ecolier 1°** (12 preguntas · 3/4/5 pts)
-  - **Pre-Ecolier 2°** (24 preguntas · 3/4/5 pts)
-  - **Ecolier 3°** (24 preguntas · 3/4/5 pts)
-  - **Ecolier 4°** (24 preguntas · 3/4/5 pts — *Nivel Iker*)
-  - **Benjamín 5°** (30 preguntas · 3/4/5 pts — *Nivel Itzel*)
-  - **Benjamín 6°** (30 preguntas · 3/4/5 pts)
-  - **Cadete 7°** (30 preguntas · 3/4/5 pts)
-  - **Cadete 8°** (30 preguntas · 3/4/5 pts)
-  - **Junior 9°** (30 preguntas · 3/4/5 pts)
-  - **Junior 10°–11°** (30 preguntas · 3/4/5 pts)
-- **3 Modos de Examen + Modo Revisión:**
-  - **Aventura Práctica:** Corrección al instante, racha de combos (`🔥`), confeti y sello animado.
-  - **Simulacro Oficial KSF:** Reloj real (60 o 75 min), puntuación oficial Canguro (base `N`, correcta `+3/+4/+5`, blanco `0`, error `-0.75/-1/-1.25`), **Hoja Óptica** (`SELECT`) con banderas de duda (`★`) y entrega final.
-  - **Reto Relámpago 5×:** 5 preguntas sorpresa balanceadas (2 de 3 pts, 2 de 4 pts y 1 de 5 pts) para entrenar en 5 minutos.
-- **Herramientas Creativas de Olimpiada:**
-  - **Lupa HD 1.55× (`X`):** Acerca diagramas y fórmulas pequeñas con desplazamiento libre en D-Pad/Stick.
-  - **Pizarra Borrador Mágica (`Y`):** Abre una hoja borrador persistente por pregunta con 5 colores, borrador y modo **Calco Transparente (`X`)** para rayar y contar directamente encima del diagrama.
-  - **Descarte por Eliminación (`B`):** Tacha opciones descartadas `(A)–(E)` o deja la pregunta en blanco en Simulacro.
-- **Perfiles Familiares, Medallero y Diplomas Wi-Fi:**
-  - Perfiles independientes (**Iker**, **Itzel**, **Papá / Pro**, **Invitado**) guardados en `save_canguro2026.json`.
-  - **Sala de Trofeos:** Medallero de los 10 niveles (**Gran Canguro, Oro, Plata, Bronce, Explorador**) y 8 logros olímpicos.
-  - **Diplomas PNG 1200×900 + Impresión Wi-Fi (`http://<IP-R36>:8087/`):** Al terminar cualquier examen puedes generar tu diploma oficial e imprimirlo desde tu celular.
-  - **5 Temas Visuales (`R2`)** (*Olimpiada Canguro, Azul Panda, Morado Mágico, Bosque Australiano, Galaxia Nocturna*) y **2 Transiciones (`L2`)** (*Vuelta de Hoja ▸* ↔ *Portal Matemático ★*).
+  `Pre-Ecolier 1°` (12), `Pre-Ecolier 2°` (24), `Ecolier 3°` (24), `Ecolier 4°` (24 · *Nivel Iker*), `Benjamín 5°` (30 · *Nivel Itzel*), `Benjamín 6°` (30), `Cadete 7°` (30), `Cadete 8°` (30), `Junior 9°` (30) y `Junior 10°–11°` (30).
+- **3 Modos de Examen + Revisión:** *Aventura Práctica*, *Simulacro Oficial KSF* (reloj 60/75 min, base `N`, `+3/+4/+5`, blanco `0`, error `-0.75/-1/-1.25` y Hoja Óptica) y *Reto Relámpago 5×*.
+- **Herramientas Creativas:** **Lupa HD 1.55× (`X`)**, **Pizarra Borrador Mágica (`Y`)** con 5 colores y modo **Calco Transparente (`X`)** encima del diagrama, y **Descarte (`B`)**.
+- **Sistema Antifraude + Panel de Papá (`START` → Panel de Papá, PIN por defecto: `↑ ↑ ↓ ↓ L1 R1`):**
+  - **Modo Examen Blindado:** bloquea Aventura Práctica y la revisión de claves sin PIN de Papá, y baraja el orden de preguntas por bloque (3/4/5 pts) para evitar memorización.
+  - **Telemetría de Honestidad:** mide segundos por reactivo, detecta adivinanzas (`< 5 s`), registra cada intento y cualquier abandono (incluso si cierran la app o apagan la consola) en `audit_log.jsonl` encadenado con **HMAC-SHA256**.
+  - **Banco de Canguro-Coins (`$CANG`):** solo otorga monedas en exámenes verificados honestos (`×1.5` en Modo Blindado) y Papá puede canjearlas por premios reales desde el Panel.
+- **WhatsApp, Telegram y Diplomas Wi-Fi:**
+  - **Código QR en pantalla (`wa.me`):** escanea con tu celular al terminar y abre WhatsApp con el reporte completo + tiempos + intentos + **Sello Papá `K26-XXXX-XXXX`** (100% offline, sin cuentas ni tokens).
+  - **Notificación automática silenciosa por Wi-Fi:** soporta **WhatsApp (CallMeBot)**, **Telegram** (envía el texto + la foto del Diploma PNG 1200×900) y Webhooks, con cola offline (`pending_alerts.json`) que reenvía si el Wi-Fi estaba apagado.
+  - **Galería Wi-Fi (`http://<IP-R36>:8087/`):** botón directo para enviar a WhatsApp, verificar en Solana o imprimir el Diploma PNG.
+- **Integración Real con Solana (100% Python puro, sin dependencias extra):**
+  - Firma transacciones **Ed25519 (RFC 8032)** al **SPL Memo Program** en **Solana Devnet** (gratis, con airdrop automático) o **Mainnet-beta**, generando una bitácora inmutable verificable en Solana Explorer con código QR propio.
 
-## Controles en R36 Ultra
-
-| Botón | Acción |
-| --- | --- |
-| **D-Pad / Stick Izq.** | Elegir opción `(A)–(E)`, mover cursor en Lupa/Pizarra o navegar menús |
-| **A** | Confirmar respuesta / Dibujar en Pizarra / Entrar |
-| **B** | Tachar opción (descarte) o dejar en blanco / Borrador en Pizarra / Volver |
-| **X** | Activar/Salir de **Lupa HD 1.55×** / Calco transparente en Pizarra / Bandera ★ en Mapa |
-| **Y** | Abrir/Cerrar **Pizarra Borrador Mágica** / Calificar en Hoja Óptica |
-| **L1 / R1** | Pregunta anterior / Pregunta siguiente (o cambiar color en Pizarra) |
-| **L2** | Alternar transición **Vuelta de Hoja ▸** ↔ **Portal Matemático ★** |
-| **R2** | Cambiar tema visual (5 temas) |
-| **SELECT** | Abrir **Hoja Óptica / Mapa del Examen** (o limpiar Pizarra) |
-| **START** | Menú del Cuaderno (Perfil, Niveles, Trofeos, Tema, Sonido, Salir) |
-| **SELECT + START** | Salida rápida segura a EmulationStation |
-
-## Instalación en R36 Ultra (1 comando desde Termux / SSH)
+## Instalación / Actualización en R36 Ultra (1 comando desde Termux / SSH)
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/agustsirk/canguro-matematico-2026-r36/main/instalar_r36ultra.sh | bash
 ```
 
-Después entra a **Ports → Canguro_2026** (o reinicia EmulationStation si aún no aparece).
+### Configurar WhatsApp, Telegram, Modo Blindado y Solana (asistente de 1 minuto)
+
+```bash
+bash /roms2/ports/canguro_2026/configurar_papa.sh
+```
+*(Si tu consola usa una sola microSD, cambia `/roms2` por `/roms`.)*
+
+## Controles en R36 Ultra
+
+| Botón | Acción |
+| --- | --- |
+| **D-Pad / Stick Izq.** | Elegir opción `(A)–(E)`, mover Lupa/Pizarra o navegar |
+| **A** | Confirmar respuesta / Dibujar / Entrar |
+| **B** | Tachar opción (descarte) o dejar en blanco / Borrador / Volver |
+| **X** | **Lupa HD 1.55×** / Calco transparente en Pizarra / Bandera ★ / Alternar QR WhatsApp↔Solana |
+| **Y** | **Pizarra Borrador Mágica** / Finalizar y Calificar en Hoja Óptica |
+| **L1 / R1** | Pregunta anterior / siguiente (o cambiar color en Pizarra / pestaña en Panel Papá) |
+| **L2 / R2** | Alternar transición Hoja↔Portal / Cambiar entre 5 temas |
+| **SELECT** | **Hoja Óptica / Mapa del Examen** (o limpiar Pizarra) |
+| **START** | Menú del Cuaderno (incluye **Panel de Papá** con PIN `↑ ↑ ↓ ↓ L1 R1`) |
+| **SELECT + START** | Salida segura a EmulationStation (registra abandono si hay examen en curso) |

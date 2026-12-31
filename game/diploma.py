@@ -190,19 +190,40 @@ class ExportadorDiploma:
             cnt = f_sub.render(f"{ok_c}/{tot_c}", True, (30, 42, 64))
             surf.blit(cnt, (bar_bg.right + 16, by))
 
+        tel = getattr(res, "telemetria", None)
+        if tel is not None:
+            seal_line = (
+                f"Sello Papá: {tel.seal_code}  ·  {tel.honesty_label}  ·  "
+                f"Intento #{tel.attempt_num} (Abandonos: {tel.prior_abandons})  ·  +{tel.cang_earned} $CANG"
+            )
+            st_col = (18, 128, 72) if tel.honesty_status == "HONEST" else (206, 42, 62)
+            sf = pygame.font.SysFont("DejaVu Sans", 21, bold=True).render(seal_line, True, st_col)
+            surf.blit(sf, (W // 2 - sf.get_width() // 2, H - 126))
+
         foot = f_body.render(f"Generado en R36 Ultra · {fecha} · ¡Sigue saltando con las matemáticas!", True, (92, 104, 128))
-        surf.blit(foot, (W // 2 - foot.get_width() // 2, H - 94))
+        surf.blit(foot, (W // 2 - foot.get_width() // 2, H - 86))
         return surf
 
-    def _actualizar_html(self, ultimo_png: str) -> None:
+    def _actualizar_html(self, ultimo_png: str, wa_url: str = "", solana_url: str = "") -> None:
         pngs = sorted([f for f in os.listdir(self.out_dir) if f.lower().endswith(".png")], reverse=True)
         cards = []
         for fn in pngs[:20]:
             tag = " <span class='tag'>NUEVO</span>" if fn == ultimo_png else ""
+            wa_btn = (
+                f"<a class='wa' href='{wa_url}' target='_blank'>Enviar a WhatsApp</a>"
+                if (fn == ultimo_png and wa_url)
+                else ""
+            )
+            sol_btn = (
+                f"<a class='sol' href='{solana_url}' target='_blank'>Ver en Solana</a>"
+                if (fn == ultimo_png and solana_url)
+                else ""
+            )
             cards.append(
                 f"<div class='card'><h3>{fn}{tag}</h3>"
                 f"<img src='{fn}' alt='{fn}'/>"
                 f"<div class='btns'>"
+                f"{wa_btn}{sol_btn}"
                 f"<button onclick=\"imprimir('{fn}')\">Imprimir Diploma</button>"
                 f"<a class='dl' href='{fn}' download>Descargar PNG</a>"
                 f"</div></div>"
@@ -218,12 +239,14 @@ class ExportadorDiploma:
   .card {{ background:#1e2d52; border:2px solid #ec7c22; border-radius:14px; padding:14px; text-align:center; }}
   .card img {{ width:100%; border-radius:10px; background:#fff; }}
   .btns {{ display:flex; gap:10px; justify-content:center; margin-top:12px; flex-wrap:wrap; }}
-  button, a.dl {{ background:#ec7c22; color:#fff; border:none; padding:10px 16px; border-radius:10px; font-weight:700; text-decoration:none; cursor:pointer; }}
+  button, a.dl, a.wa, a.sol {{ background:#ec7c22; color:#fff; border:none; padding:10px 16px; border-radius:10px; font-weight:700; text-decoration:none; cursor:pointer; }}
   a.dl {{ background:#224082; border:1px solid #ffce42; }}
+  a.wa {{ background:#25D366; color:#0b2414; }}
+  a.sol {{ background:#8844da; color:#fff; }}
   .tag {{ background:#34a662; color:#fff; padding:2px 8px; border-radius:6px; font-size:12px; }}
 </style></head><body>
   <h1>Diplomas · Canguro Matemático 2026</h1>
-  <p class="sub">Conecta tu celular al mismo Wi-Fi que tu R36 Ultra y descarga o imprime tu diploma oficial.</p>
+  <p class="sub">Conecta tu celular al mismo Wi-Fi que tu R36 Ultra para compartir por WhatsApp, verificar en Solana o imprimir.</p>
   <div class="grid">{''.join(cards)}</div>
   <script>
     function imprimir(src) {{
@@ -236,14 +259,21 @@ class ExportadorDiploma:
         with open(os.path.join(self.out_dir, "index.html"), "w", encoding="utf-8") as fh:
             fh.write(html)
 
-    def exportar(self, student_name: str, res: ResultadoExamen, iniciar_wifi: bool = True) -> ResultadoDiploma:
+    def exportar(
+        self,
+        student_name: str,
+        res: ResultadoExamen,
+        iniciar_wifi: bool = True,
+        wa_url: str = "",
+        solana_url: str = "",
+    ) -> ResultadoDiploma:
         fecha = datetime.now().strftime("%Y-%m-%d %H:%M")
         stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
         fn = f"diploma_{self._slug(student_name)}_{res.level_id}_{stamp}.png"
         png_path = os.path.join(self.out_dir, fn)
         surf = self._render_diploma(student_name, res, fecha)
         pygame.image.save(surf, png_path)
-        self._actualizar_html(fn)
+        self._actualizar_html(fn, wa_url=wa_url, solana_url=solana_url)
         wifi_url = self.iniciar_servidor_wifi() if iniciar_wifi else ""
         return ResultadoDiploma(
             png_path=png_path,

@@ -13,7 +13,7 @@ Incluye la fórmula oficial de puntuación KSF (Canguro Matemático):
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 from config import MEDAL_SPECS
 
@@ -78,6 +78,7 @@ class ResultadoExamen:
     block_stats: Dict[int, Tuple[int, int]]  # pts -> (correct, total)
     questions: List[Pregunta] = field(default_factory=list)
     answers: Dict[int, str] = field(default_factory=dict)  # index -> letter
+    telemetria: Optional[Any] = None
 
     @property
     def ratio(self) -> float:
@@ -104,6 +105,9 @@ class SesionExamen:
         mode: str,
         questions: List[Pregunta],
         duration_min: int = 60,
+        attempt_id: str = "",
+        attempt_num: int = 1,
+        prior_abandons: int = 0,
     ) -> None:
         self.level_id = level_id
         self.level_title = level_title
@@ -116,6 +120,10 @@ class SesionExamen:
         self.eliminated: Dict[int, List[str]] = {} # idx -> letras tachadas por el alumno
         self.flagged: Dict[int, bool] = {}         # idx -> bandera de revisión
         self.checked: Dict[int, bool] = {}         # idx -> ya verificada en modo práctica/relámpago
+        self.question_times: Dict[int, float] = {} # idx -> segundos invertidos en esa pregunta
+        self.attempt_id = attempt_id
+        self.attempt_num = attempt_num
+        self.prior_abandons = prior_abandons
         self.streak = 0
         self.best_streak = 0
         self.finished = False

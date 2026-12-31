@@ -40,6 +40,8 @@ class PantallaNiveles(PantallaBase):
     def on_enter(self) -> None:
         last_lv = str(self.app.progreso.perfil_activo.get("last_level", "ecolier_4"))
         self.sel_idx = self.app.banco.level_index(last_lv)
+        if self.app.seguridad.modo_blindado and self.mode_idx == 0:
+            self.mode_idx = 1  # Simulacro Oficial por defecto en Modo Blindado
 
     def footer_hints(self) -> str:
         return "D-Pad: Nivel · X/Y: Cambiar Modo · A: ¡Empezar! · B: Portada · R2: Tema"
@@ -99,7 +101,8 @@ class PantallaNiveles(PantallaBase):
             fg = (255, 255, 255) if is_act else theme["ink"]
             bd = (255, 218, 86) if is_act else theme["card_border"]
             ui.draw_card(surf, rect, bg, bd, 3 if is_act else 1, 9)
-            t = ui.font(13, bold=True).render(("★ " if is_act else "") + mname, True, fg)
+            disp = mname + (" [PIN]" if (mid == "practica" and self.app.seguridad.modo_blindado) else "")
+            t = ui.font(12 if "[PIN]" in disp else 13, bold=True).render(("★ " if is_act else "") + disp, True, fg)
             surf.blit(t, (rect.centerx - t.get_width() // 2, rect.centery - t.get_height() // 2))
 
         desc_txt = ui.font(12, bold=True).render(self.MODES[self.mode_idx][2], True, theme["muted"])
