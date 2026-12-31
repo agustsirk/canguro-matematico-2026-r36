@@ -1,0 +1,2806 @@
+{
+  "title": "Canguro Matemático 2026",
+  "source": "KSF 2026 · Canguro Matemático Costarricense",
+  "levels": [
+    {
+      "id": "preecolier_1",
+      "category": "Pre-Ecolier",
+      "title": "Pre-Ecolier 1°",
+      "subtitle": "Primer Grado · Primaria",
+      "grade_tag": "1°",
+      "count": 12,
+      "duration_min": 60,
+      "accent": [
+        244,
+        140,
+        48
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/preecolier_1/q01.png",
+          "width": 860,
+          "height": 340,
+          "preview": "1. La imagen muestra una mariquita. ¿Cuál de las siguientes opciones muestra la misma mariquita? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/preecolier_1/q02.png",
+          "width": 860,
+          "height": 671,
+          "preview": "2. ¿Qué pieza completa el rompecabezas? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/preecolier_1/q03.png",
+          "width": 860,
+          "height": 381,
+          "preview": "3. El perro puede correr por todo el laberinto donde tenga camino libre, pero no puede entrar a los lugares que están cerrados. En total, ¿c",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/preecolier_1/q04.png",
+          "width": 860,
+          "height": 378,
+          "preview": "4. Los amigos de Ana llegan de visita a su casa y se quitan los zapatos. Sus zapatos se ven en la imagen. ¿Cuántos amigos han llegado a visi",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/preecolier_1/q05.png",
+          "width": 860,
+          "height": 519,
+          "preview": "5. Bernardo tiene 6 fichas sobre la mesa, como se muestra en la imagen. Cada ficha es azul por un lado y blanca por el otro. ¿Qué verá Berna",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/preecolier_1/q06.png",
+          "width": 860,
+          "height": 576,
+          "preview": "6. La imagen muestra 2 familias diferentes de monstruos. ¿Cuál de los siguientes grupos está formado solamente por monstruos de una misma fa",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/preecolier_1/q07.png",
+          "width": 849,
+          "height": 330,
+          "preview": "7. ¿Cuántos cuadrados verdes más que cuadrados blancos hay en la imagen? (A) 4 (B) 5 (C) 6 (D) 7 (E) 8",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/preecolier_1/q08.png",
+          "width": 860,
+          "height": 471,
+          "preview": "8. Paul escribió los números del 1 al 12. Luego, Paul escondió dos de los números. ¿Cuál es la suma de los dos números que Paul escondió? (A",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/preecolier_1/q09.png",
+          "width": 860,
+          "height": 364,
+          "preview": "9. Anya quiere completar el dibujo para que haya un borde de fichas amarillas alrededor de todas las fichas blancas. Como mínimo, ¿cuántas f",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/preecolier_1/q10.png",
+          "width": 860,
+          "height": 374,
+          "preview": "10. Las abejas formaron dos círculos. ¿Cuántas abejas deben moverse del círculo A al círculo B para que haya el mismo número de abejas en ca",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/preecolier_1/q11.png",
+          "width": 860,
+          "height": 381,
+          "preview": "11. La abuela divide un queque con 3 cortes. Luego, gira el queque y hace 4 cortes más, como se muestra en la imagen. ¿Cuántos pedazos de qu",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/preecolier_1/q12.png",
+          "width": 860,
+          "height": 420,
+          "preview": "12. Billy el castor está pintando la K en la imagen que se muestra. Ya ha utilizado 1 tubo de pintura. ¿Cuántos tubos más necesita para term",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "preecolier_2",
+      "category": "Pre-Ecolier",
+      "title": "Pre-Ecolier 2°",
+      "subtitle": "Segundo Grado · Primaria",
+      "grade_tag": "2°",
+      "count": 24,
+      "duration_min": 60,
+      "accent": [
+        236,
+        114,
+        62
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/preecolier_2/q01.png",
+          "width": 860,
+          "height": 340,
+          "preview": "1. La imagen muestra una mariquita. ¿Cuál de las siguientes opciones muestra la misma mariquita? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/preecolier_2/q02.png",
+          "width": 860,
+          "height": 671,
+          "preview": "2. ¿Qué pieza completa el rompecabezas? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/preecolier_2/q03.png",
+          "width": 860,
+          "height": 379,
+          "preview": "3. El perro puede correr por todo el laberinto donde tenga camino libre, pero no puede entrar a los lugares que están cerrados. En total, ¿c",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/preecolier_2/q04.png",
+          "width": 860,
+          "height": 375,
+          "preview": "4. Los amigos de Ana llegan de visita a su casa y se quitan los zapatos. Sus zapatos se ven en la imagen. ¿Cuántos amigos han llegado a visi",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/preecolier_2/q05.png",
+          "width": 860,
+          "height": 412,
+          "preview": "5. En un juego de lanzar aros, cada vez que un aro entra en el palo, los jugadores ganan 3 puntos. En el juego que ves, ¿cuántos puntos gana",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/preecolier_2/q06.png",
+          "width": 860,
+          "height": 519,
+          "preview": "6. Bernardo tiene 6 fichas sobre la mesa, como se muestra en la imagen. Cada ficha es azul por un lado y blanca por el otro. ¿Qué verá Berna",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/preecolier_2/q07.png",
+          "width": 860,
+          "height": 576,
+          "preview": "7. La imagen muestra 2 familias diferentes de monstruos. ¿Cuál de los siguientes grupos está formado solamente por monstruos de una misma fa",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/preecolier_2/q08.png",
+          "width": 849,
+          "height": 329,
+          "preview": "8. ¿Cuántos cuadrados verdes más que cuadrados blancos hay en la imagen? (A) 4 (B) 5 (C) 6 (D) 7 (E) 8",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/preecolier_2/q09.png",
+          "width": 860,
+          "height": 292,
+          "preview": "9. Abigail escribe las tres primeras letras del abecedario en una ventana. Luego, dibuja un corazón después de la última letra, como se mues",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/preecolier_2/q10.png",
+          "width": 860,
+          "height": 385,
+          "preview": "10. Las abejas formaron dos círculos. ¿Cuántas abejas deben moverse del círculo A al círculo B para que haya el mismo número de abejas en ca",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/preecolier_2/q11.png",
+          "width": 860,
+          "height": 383,
+          "preview": "11. La abuela divide un queque con 3 cortes. Luego, gira el queque y hace 4 cortes más, como se muestra en la imagen. ¿Cuántos pedazos de qu",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/preecolier_2/q12.png",
+          "width": 860,
+          "height": 401,
+          "preview": "12. Verde, el loro, tarda 2 segundos en saltar de una tabla a la siguiente. Verde salta desde la tabla 1 hasta la tabla 10, avanzando de una",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/preecolier_2/q13.png",
+          "width": 860,
+          "height": 390,
+          "preview": "13. Un rompecabezas en forma de canguro se rompe en cinco piezas. Cuatro de las piezas se muestran a la derecha. ¿Qué pieza falta? (A) (B) (",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/preecolier_2/q14.png",
+          "width": 860,
+          "height": 436,
+          "preview": "14. Billy el castor está pintando la K en la imagen que se muestra. Ya ha utilizado 1 tubo de pintura. ¿Cuántos tubos más necesita para term",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/preecolier_2/q15.png",
+          "width": 860,
+          "height": 509,
+          "preview": "15. Stephanie tiene 3 libros: 1 azul, 1 amarillo y 1 rojo. • El libro amarillo tiene 4 páginas más que el libro rojo. • El libro amarillo ta",
+          "note": "Nota oficial KSF 2026: En el cuadernillo impreso hubo errata ('menos' en vez de 'más'). La diferencia entre el libro rojo y el azul es 3 páginas → (A)."
+        },
+        {
+          "num": 16,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/preecolier_2/q16.png",
+          "width": 860,
+          "height": 561,
+          "preview": "16. El cubo grande de la imagen está hecho con 18 cubos azules y 9 cubos amarillos. Daniel mira la cara izquierda del cubo grande, como indi",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/preecolier_2/q17.png",
+          "width": 860,
+          "height": 374,
+          "preview": "17. Filip ha construido 6 torres utilizando cubos verdes y cubos azules. Cada torre está formada por 5 cubos. Los cubos del mismo color no p",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/preecolier_2/q18.png",
+          "width": 860,
+          "height": 562,
+          "preview": "18. ¿Qué figura es imposible de hacer con las dos fichas que se muestran? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/preecolier_2/q19.png",
+          "width": 860,
+          "height": 487,
+          "preview": "19. La tabla de la figura se formó al combinar la forma de la parte izquierda con la figura del animal en la parte de arriba. Después, algui",
+          "note": ""
+        },
+        {
+          "num": 20,
+          "points": 5,
+          "answer": "A",
+          "image": "questions/preecolier_2/q20.png",
+          "width": 860,
+          "height": 461,
+          "preview": "20. Ania está haciendo una pulsera colocando bolitas en un hilo. • Primero, coloca 2 bolitas blancas en el lado izquierdo del hilo, • luego ",
+          "note": ""
+        },
+        {
+          "num": 21,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/preecolier_2/q21.png",
+          "width": 860,
+          "height": 616,
+          "preview": "21. Raquel tiene tres tarjetas y dos sobres. Raquel colocó una tarjeta dentro de cada sobre sin girarla. Luego, ella logró ver dos números p",
+          "note": ""
+        },
+        {
+          "num": 22,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/preecolier_2/q22.png",
+          "width": 751,
+          "height": 439,
+          "preview": "22. Arek, Darek y Marek llegaron al gimnasio en diferentes momentos. • Arek dice: “Yo llegué primero.” • Marek dice: “Yo llegué primero que ",
+          "note": ""
+        },
+        {
+          "num": 23,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/preecolier_2/q23.png",
+          "width": 860,
+          "height": 305,
+          "preview": "23. Martina ha colocado diez fichas numeradas en dos filas, como se muestra en la imagen. Quiere intercambiar una ficha de la primera fila p",
+          "note": ""
+        },
+        {
+          "num": 24,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/preecolier_2/q24.png",
+          "width": 860,
+          "height": 127,
+          "preview": "24. En Estambul, una gata tiene siete gatitos. Uno de los gatitos hombres se llama Albert y una de las gatitas mujeres se llama Stella. Stel",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "ecolier_3",
+      "category": "Ecolier",
+      "title": "Ecolier 3°",
+      "subtitle": "Tercer Grado · Primaria",
+      "grade_tag": "3°",
+      "count": 24,
+      "duration_min": 60,
+      "accent": [
+        48,
+        178,
+        118
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/ecolier_3/q01.png",
+          "width": 860,
+          "height": 412,
+          "preview": "1. En un juego de lanzar aros, cada vez que un aro entra en el palo, los jugadores ganan 3 puntos. En el juego que ves, ¿cuántos puntos gana",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/ecolier_3/q02.png",
+          "width": 860,
+          "height": 332,
+          "preview": "2. Anita quiere hacer unas cajitas que contengan un lápiz y un pincel de cada tipo. ¿Cuántas cajitas pequeñas completas puede hacer Anita a ",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/ecolier_3/q03.png",
+          "width": 860,
+          "height": 416,
+          "preview": "3. Vilka está en el cuadrado con rayas entre W, X, Y y Z. Kelia está en el cuadrado con rayas entre P, Q, R y S. ¿Qué ruta debe tomar Vilka ",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/ecolier_3/q04.png",
+          "width": 860,
+          "height": 363,
+          "preview": "4. Alina tiene una regla numérica flexible. Ella quiere medir la distancia marcada por la línea negra, como se muestra a continuación. Cuand",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/ecolier_3/q05.png",
+          "width": 860,
+          "height": 292,
+          "preview": "5. Abigail escribe las tres primeras letras del abecedario en una ventana. Luego, dibuja un corazón después de la última letra, como se mues",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/ecolier_3/q06.png",
+          "width": 855,
+          "height": 503,
+          "preview": "6. Finn tiene 5 lápices. • El más pequeño es el azul. • El verde y el rojo son del mismo tamaño. • El morado es más pequeño que el amarillo.",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/ecolier_3/q07.png",
+          "width": 860,
+          "height": 402,
+          "preview": "7. Un rompecabezas en forma de canguro se rompe en cinco piezas. Cuatro de las piezas se muestran a la derecha. ¿Qué pieza falta? (A) (B) (C",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/ecolier_3/q08.png",
+          "width": 860,
+          "height": 576,
+          "preview": "8. La imagen muestra 2 familias diferentes de monstruos. ¿Cuál de los siguientes grupos está formado solamente por monstruos de una misma fa",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/ecolier_3/q09.png",
+          "width": 860,
+          "height": 857,
+          "preview": "9. Al camino que ves le falta una parte para estar completo. • La parte que falta no se puede girar. • La parte que falta debe tocar ambos l",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/ecolier_3/q10.png",
+          "width": 860,
+          "height": 413,
+          "preview": "10. Ann coloca un cuadrado blanco sobre la mesa. Luego, coloca un cuadrado gris sobre el blanco y luego uno negro encima, como se muestra. L",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/ecolier_3/q11.png",
+          "width": 860,
+          "height": 645,
+          "preview": "11. Las tres imágenes muestran un tigre , un canguro , un león , y una avestruz cuando estaban escapando del zoológico. ¿En qué orden escapa",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/ecolier_3/q12.png",
+          "width": 860,
+          "height": 465,
+          "preview": "12. Bella está haciendo un mosaico para su amiga. Ella tiene intención de usar 4 de las siguientes piezas para terminarlo. ¿Cuál pieza no us",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/ecolier_3/q13.png",
+          "width": 860,
+          "height": 315,
+          "preview": "13. Cada flecha muestra cómo debe moverse Indira de una casilla a la siguiente. ¿Desde qué casilla debe empezar Indira para visitar todas la",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/ecolier_3/q14.png",
+          "width": 860,
+          "height": 374,
+          "preview": "14. Filip ha construido 6 torres utilizando cubos gris oscuro y cubos gris claro. Cada torre está formada por 5 cubos. Los cubos del mismo c",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/ecolier_3/q15.png",
+          "width": 860,
+          "height": 305,
+          "preview": "15. Martina ha colocado diez fichas numeradas en dos filas, como se muestra en la imagen. Quiere intercambiar una ficha de la primera fila p",
+          "note": ""
+        },
+        {
+          "num": 16,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/ecolier_3/q16.png",
+          "width": 860,
+          "height": 616,
+          "preview": "16. Raquel tiene tres tarjetas y dos sobres. Raquel colocó una tarjeta dentro de cada sobre sin girarla. Luego, ella logró ver dos números p",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/ecolier_3/q17.png",
+          "width": 860,
+          "height": 454,
+          "preview": "17. Cada patrón en las 5 filas que se muestran en la imagen, representa uno de los números de tres dígitos: 183, 451, 521, 872 y 882, pero n",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/ecolier_3/q18.png",
+          "width": 849,
+          "height": 397,
+          "preview": "18. En un pueblo hay dos tipos de monstruos: • Monstruos con 1 ojo y 4 patas, • Monstruos con 3 ojos y 2 patas. Cuando todos los monstruos d",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/ecolier_3/q19.png",
+          "width": 860,
+          "height": 397,
+          "preview": "19. Selina ha construido torres con cubos sobre una cuadrícula. Mirando desde arriba, el número de cada torre indica su altura. Mirando de f",
+          "note": ""
+        },
+        {
+          "num": 20,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/ecolier_3/q20.png",
+          "width": 860,
+          "height": 342,
+          "preview": "20. Cela, Ela y Fela fueron a una heladería. Una de las chicas compra helado de fresa, otra compra helado de vainilla y la otra compra helad",
+          "note": ""
+        },
+        {
+          "num": 21,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/ecolier_3/q21.png",
+          "width": 860,
+          "height": 335,
+          "preview": "21. Rosy quiere escribir los números 2, 0, 2, 6 en la cuadrícula mostrada, de modo que en cada fila y en cada columna haya exactamente un 0,",
+          "note": ""
+        },
+        {
+          "num": 22,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/ecolier_3/q22.png",
+          "width": 860,
+          "height": 482,
+          "preview": "22. Cinco osos polares, Karen, Lisa, Marieke, Nadja y Peter, guardan cada uno en un balde los peces que han capturado. • Karen le dice a Lis",
+          "note": ""
+        },
+        {
+          "num": 23,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/ecolier_3/q23.png",
+          "width": 860,
+          "height": 266,
+          "preview": "23. Hay cuatro botones en fila: dos círculos y dos triángulos. Cuando tocás un botón, él y los que están a la par cambian de forma. El círcu",
+          "note": ""
+        },
+        {
+          "num": 24,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/ecolier_3/q24.png",
+          "width": 860,
+          "height": 501,
+          "preview": "24. Las tres niñas, Lea, Ida y Mia, tienen cada una, una caja con palos. Una de ellas tiene palos de , otra de y la útlima de . No sabemos q",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "ecolier_4",
+      "category": "Ecolier",
+      "title": "Ecolier 4°",
+      "subtitle": "Cuarto Grado · ¡Nivel Iker!",
+      "grade_tag": "4°",
+      "count": 24,
+      "duration_min": 60,
+      "accent": [
+        34,
+        120,
+        238
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/ecolier_4/q01.png",
+          "width": 860,
+          "height": 713,
+          "preview": "1. ¿Qué animal completa el rompecabezas? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/ecolier_4/q02.png",
+          "width": 860,
+          "height": 334,
+          "preview": "2. Anita quiere hacer unas cajitas que contengan un lápiz y un pincel de cada tipo. ¿Cuántas cajitas pequeñas completas puede hacer Anita a ",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/ecolier_4/q03.png",
+          "width": 860,
+          "height": 408,
+          "preview": "3. Vilka está en el cuadrado con rayas entre W, X, Y y Z. Kelia está en el cuadrado con rayas entre P, Q, R y S. ¿Qué ruta debe tomar Vilka ",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/ecolier_4/q04.png",
+          "width": 860,
+          "height": 352,
+          "preview": "4. Alina tiene una regla numérica flexible. Ella quiere medir la distancia marcada por la línea negra, como se muestra a continuación. Cuand",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/ecolier_4/q05.png",
+          "width": 854,
+          "height": 475,
+          "preview": "5. Finn tiene 5 lápices. • El más pequeño es el azul. • El verde y el rojo son del mismo tamaño. • El morado es más pequeño que el amarillo.",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/ecolier_4/q06.png",
+          "width": 860,
+          "height": 812,
+          "preview": "6. Al camino que ves le falta una parte para estar completo. • La parte que falta no se puede girar. • La parte que falta debe tocar ambos l",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/ecolier_4/q07.png",
+          "width": 860,
+          "height": 508,
+          "preview": "7. Dan dibuja un canguro blanco, gris o negro en cada cuadrito. Después, cada fila y cada columna tiene exactamente un canguro blanco, uno g",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/ecolier_4/q08.png",
+          "width": 860,
+          "height": 409,
+          "preview": "8. Ann coloca un cuadrado blanco sobre la mesa. Luego, coloca un cuadrado gris sobre el blanco y luego uno negro encima, como se muestra. Lu",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/ecolier_4/q09.png",
+          "width": 860,
+          "height": 645,
+          "preview": "9. Las tres imágenes muestran un tigre , un canguro , un león , y una avestruz cuando estaban escapando del zoológico. ¿En qué orden escapar",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/ecolier_4/q10.png",
+          "width": 860,
+          "height": 465,
+          "preview": "10. Bella está haciendo un mosaico para su amiga. Ella tiene intención de usar 4 de las siguientes piezas para terminarlo. ¿Cuál pieza no us",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/ecolier_4/q11.png",
+          "width": 860,
+          "height": 647,
+          "preview": "11. Julio juntó tres bloques iguales. En cada bloque, la cara negra está frente a la blanca, y la cara gris está frente a otra cara gris, co",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/ecolier_4/q12.png",
+          "width": 860,
+          "height": 315,
+          "preview": "12. Cada flecha muestra cómo debe moverse Indira de una casilla a la siguiente. ¿Desde qué casilla debe empezar Indira para visitar todas la",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/ecolier_4/q13.png",
+          "width": 860,
+          "height": 454,
+          "preview": "13. Cada patrón en las 5 filas que se muestran en la imagen, representa uno de los números de tres dígitos: 183, 451, 521, 872 y 882, pero n",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/ecolier_4/q14.png",
+          "width": 849,
+          "height": 396,
+          "preview": "14. En un pueblo hay dos tipos de monstruos: • Monstruos con 1 ojo y 4 patas, • Monstruos con 3 ojos y 2 patas. Cuando todos los monstruos d",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/ecolier_4/q15.png",
+          "width": 860,
+          "height": 397,
+          "preview": "15. Selina ha construido torres con cubos sobre una cuadrícula. Mirando desde arriba, el número de cada torre indica su altura. Mirando de f",
+          "note": ""
+        },
+        {
+          "num": 16,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/ecolier_4/q16.png",
+          "width": 860,
+          "height": 342,
+          "preview": "16. Cela, Ela y Fela fueron a una heladería. Una de las chicas compra helado de fresa, otra compra helado de vainilla y la otra compra helad",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/ecolier_4/q17.png",
+          "width": 860,
+          "height": 335,
+          "preview": "17. Rosy quiere escribir los números 2, 0, 2, 6 en la cuadrícula mostrada, de modo que en cada fila y en cada columna haya exactamente un 0,",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/ecolier_4/q18.png",
+          "width": 860,
+          "height": 482,
+          "preview": "18. Cinco osos polares, Karen, Lisa, Marieke, Nadja y Peter, guardan cada uno en un balde los peces que han capturado. • Karen le dice a Lis",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/ecolier_4/q19.png",
+          "width": 860,
+          "height": 604,
+          "preview": "19. Cinco amigas, Hoa, My, Toa, Ly y Chi, se toman de las manos para hacer un círculo, mirando hacia arriba. • Hoa sostiene la mano izquierd",
+          "note": ""
+        },
+        {
+          "num": 20,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/ecolier_4/q20.png",
+          "width": 860,
+          "height": 394,
+          "preview": "20. Alex tiene 13 cartas con dígitos y símbolos aritméticos: Utilizando algunas de estas cartas, sin girar ninguna, formó un cálculo válido ",
+          "note": ""
+        },
+        {
+          "num": 21,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/ecolier_4/q21.png",
+          "width": 860,
+          "height": 501,
+          "preview": "21. Las tres niñas, Lea, Ida y Mia, tienen cada una, una caja con palos. Una de ellas tiene palos de , otra de y la útlima de . No sabemos q",
+          "note": ""
+        },
+        {
+          "num": 22,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/ecolier_4/q22.png",
+          "width": 860,
+          "height": 546,
+          "preview": "22. El cubo grande está formado por 16 cubos gris oscuro y 11 cubos gris claro, todos del mismo tamaño. Lily mira hacia el cubo en la direcc",
+          "note": ""
+        },
+        {
+          "num": 23,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/ecolier_4/q23.png",
+          "width": 860,
+          "height": 266,
+          "preview": "23. Hay cuatro botones en fila: dos círculos y dos triángulos. Cuando tocás un botón, él y los que están a la par cambian de forma. El círcu",
+          "note": ""
+        },
+        {
+          "num": 24,
+          "points": 5,
+          "answer": "A",
+          "image": "questions/ecolier_4/q24.png",
+          "width": 860,
+          "height": 270,
+          "preview": "24. En cada cuadro hay al menos un dulce. El número que aparece en cada cuadro representa la suma total de los dulces que hay en los cuadros",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "benjamin_5",
+      "category": "Benjamín",
+      "title": "Benjamín 5°",
+      "subtitle": "Quinto Grado · ¡Nivel Itzel!",
+      "grade_tag": "5°",
+      "count": 30,
+      "duration_min": 75,
+      "accent": [
+        156,
+        84,
+        224
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/benjamin_5/q01.png",
+          "width": 860,
+          "height": 331,
+          "preview": "1. Anita quiere hacer unas cajitas que contengan un lápiz y un pincel de cada tipo. ¿Cuántas cajitas pequeñas completas puede hacer Anita a ",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/benjamin_5/q02.png",
+          "width": 860,
+          "height": 359,
+          "preview": "2. Alina tiene una regla numérica flexible. Ella quiere medir la distancia marcada por la línea negra, como se muestra a continuación. Cuand",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/benjamin_5/q03.png",
+          "width": 854,
+          "height": 494,
+          "preview": "3. Finn tiene 5 lápices. • El más pequeño es el azul. • El verde y el rojo son del mismo tamaño. • El morado es más pequeño que el amarillo.",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/benjamin_5/q04.png",
+          "width": 860,
+          "height": 812,
+          "preview": "4. Al camino que ves le falta una parte para estar completo. • La parte que falta no se puede girar. • La parte que falta debe tocar ambos l",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/benjamin_5/q05.png",
+          "width": 860,
+          "height": 508,
+          "preview": "5. Dan dibuja un canguro blanco, gris o negro en cada cuadrito. Después, cada fila y cada columna tiene exactamente un canguro blanco, uno g",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/benjamin_5/q06.png",
+          "width": 860,
+          "height": 315,
+          "preview": "6. Cada flecha muestra cómo debe moverse Indira de una casilla a la siguiente. ¿Desde qué casilla debe empezar Indira para visitar todas las",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/benjamin_5/q07.png",
+          "width": 860,
+          "height": 454,
+          "preview": "7. Cada patrón en las 5 filas que se muestran en la imagen, representa uno de los números de tres dígitos: 183, 451, 521, 872 y 882, pero no",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/benjamin_5/q08.png",
+          "width": 849,
+          "height": 396,
+          "preview": "8. En un pueblo hay dos tipos de monstruos: • Monstruos con 1 ojo y 4 patas, • Monstruos con 3 ojos y 2 patas. Cuando todos los monstruos de",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/benjamin_5/q09.png",
+          "width": 860,
+          "height": 400,
+          "preview": "9. Selina ha construido torres con cubos sobre una cuadrícula. Mirando desde arriba, el número de cada torre indica su altura. Mirando de fr",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/benjamin_5/q10.png",
+          "width": 860,
+          "height": 487,
+          "preview": "10. Cinco osos polares, Karen, Lisa, Marieke, Nadja y Peter, guardan cada uno en un balde los peces que han capturado. • Karen le dice a Lis",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/benjamin_5/q11.png",
+          "width": 860,
+          "height": 268,
+          "preview": "11. Hay cuatro botones en fila: dos círculos y dos triángulos. Cuando tocás un botón, él y los que están a la par cambian de forma. El círcu",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/benjamin_5/q12.png",
+          "width": 860,
+          "height": 270,
+          "preview": "12. En cada cuadro hay al menos un dulce. El número que aparece en cada cuadro representa la suma total de los dulces que hay en los cuadros",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/benjamin_5/q13.png",
+          "width": 860,
+          "height": 436,
+          "preview": "13. El piso está hecho con cinco baldosas diferentes. Las baldosas están acomodadas siguiendo un patrón que se repite una y otra vez. Eva le",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/benjamin_5/q14.png",
+          "width": 860,
+          "height": 200,
+          "preview": "14. La pulsera de Luna está hecha de tres tipos diferentes de abalorios. Tiene dos abalorios que son esferas y están uno al lado del otro. N",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/benjamin_5/q15.png",
+          "width": 860,
+          "height": 293,
+          "preview": "15. Sofía tiene dos tipos de figuras de papel, como se muestra en la imagen de la izquierda. ¿Cuántas figuras de papel necesita en total Sof",
+          "note": ""
+        },
+        {
+          "num": 16,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/benjamin_5/q16.png",
+          "width": 860,
+          "height": 148,
+          "preview": "16. Un dado estándar tiene seis caras numeradas del 1 al 6. La suma de los números en las caras opuestas siempre es 7. Los números en tres c",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/benjamin_5/q17.png",
+          "width": 717,
+          "height": 742,
+          "preview": "17. Hay cuatro lámparas en el aula, como se muestra en la imagen. Betty las mira desde abajo. ¿Qué ve Betty? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/benjamin_5/q18.png",
+          "width": 860,
+          "height": 621,
+          "preview": "18. En una plantilla, las líneas punteadas muestran dónde doblar y las líneas continuas mues- tran dónde cortar. ¿Cuál de las siguientes pla",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/benjamin_5/q19.png",
+          "width": 860,
+          "height": 218,
+          "preview": "19. Anthea quiere colocar varias calcomanías de la siguiente forma . Ella coloca una encima de la otra para formar la flor que se ve así: . ",
+          "note": ""
+        },
+        {
+          "num": 20,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/benjamin_5/q20.png",
+          "width": 860,
+          "height": 101,
+          "preview": "20. Una pizza se corta en 8 porciones iguales. Max come un cuarto de la pizza y Grace se come un medio de lo que queda, ¿cuántas rebanadas s",
+          "note": ""
+        },
+        {
+          "num": 21,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/benjamin_5/q21.png",
+          "width": 860,
+          "height": 576,
+          "preview": "21. Lukas tiene una tira rectangular de papel. Un lado es blanco y el otro gris. En el lado blanco dibujó cinco líneas y dobló la tira a lo ",
+          "note": ""
+        },
+        {
+          "num": 22,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/benjamin_5/q22.png",
+          "width": 860,
+          "height": 430,
+          "preview": "22. La primera imagen muestra la cara de un canguro. La segunda imagen muestra lo que sucedió después de que el canguro se reflejara dos vec",
+          "note": ""
+        },
+        {
+          "num": 23,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/benjamin_5/q23.png",
+          "width": 860,
+          "height": 153,
+          "preview": "23. Las visitas a las cuevas se realizan en vehículos donde caben 3 turistas. Los vehículos salen cada dos minutos y el recorrido dura 10 mi",
+          "note": ""
+        },
+        {
+          "num": 24,
+          "points": 5,
+          "answer": "A",
+          "image": "questions/benjamin_5/q24.png",
+          "width": 860,
+          "height": 102,
+          "preview": "24. Un reloj digital de 24 horas funciona correctamente, pero la posición de dos de sus dígitos está invertida. Actualmente, marca las 15:69",
+          "note": ""
+        },
+        {
+          "num": 25,
+          "points": 5,
+          "answer": "A",
+          "image": "questions/benjamin_5/q25.png",
+          "width": 860,
+          "height": 369,
+          "preview": "25. Los números 0, 1, 2, 3, 4, 5 y 6 se deben escribir en los círculos mostrados. Cada número debe colocarse en un círculo diferente, de mod",
+          "note": ""
+        },
+        {
+          "num": 26,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/benjamin_5/q26.png",
+          "width": 860,
+          "height": 203,
+          "preview": "26. En la clase de matemática hay una caja con confites. Charles, Paul y Simon se turnan para sacar confites de la caja. Primero Charles sac",
+          "note": ""
+        },
+        {
+          "num": 27,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/benjamin_5/q27.png",
+          "width": 860,
+          "height": 400,
+          "preview": "27. Las áreas de cuatro de las regiones sombreadas mostradas son iguales. ¿Cuál región sombreada tiene un área diferente? (A) (B) (C) (D) (E",
+          "note": ""
+        },
+        {
+          "num": 28,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/benjamin_5/q28.png",
+          "width": 860,
+          "height": 262,
+          "preview": "28. Un grupo de estudiantes tiene una caja de manzanas. Quieren repartirlas equitativamente. Observan que: • Si hubiera 80 manzanas más, cad",
+          "note": ""
+        },
+        {
+          "num": 29,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/benjamin_5/q29.png",
+          "width": 860,
+          "height": 346,
+          "preview": "29. Julia tiene 9 bolas con un peso de 1 kg, 2 kg y así sucesivamente hasta 9 kg. Coloca coloca siete de ellas en una balanza de manera que ",
+          "note": ""
+        },
+        {
+          "num": 30,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/benjamin_5/q30.png",
+          "width": 860,
+          "height": 265,
+          "preview": "30. Las cinco tazas que se muestran son de Leonard, Rajesh, Amy, Penny y Sheldon, pero no sabemos cuál es cuál. Las agarraderas de las tazas",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "benjamin_6",
+      "category": "Benjamín",
+      "title": "Benjamín 6°",
+      "subtitle": "Sexto Grado · Primaria",
+      "grade_tag": "6°",
+      "count": 30,
+      "duration_min": 75,
+      "accent": [
+        216,
+        72,
+        136
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/benjamin_6/q01.png",
+          "width": 860,
+          "height": 437,
+          "preview": "1. El piso está hecho con cinco baldosas diferentes. Las baldosas están acomodadas siguiendo un patrón que se repite una y otra vez. Eva le ",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/benjamin_6/q02.png",
+          "width": 860,
+          "height": 200,
+          "preview": "2. La pulsera de Luna está hecha de tres tipos diferentes de abalorios. Tiene dos abalorios que son esferas y están uno al lado del otro. No",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/benjamin_6/q03.png",
+          "width": 860,
+          "height": 468,
+          "preview": "3. ¿Cuál de las piezas que se muestran a continuación se necesita para completar el rompecabezas? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/benjamin_6/q04.png",
+          "width": 860,
+          "height": 293,
+          "preview": "4. Sofía tiene dos tipos de figuras de papel, como se muestra en la imagen de la izquierda. ¿Cuántas figuras de papel necesita en total Sofí",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/benjamin_6/q05.png",
+          "width": 860,
+          "height": 148,
+          "preview": "5. Un dado estándar tiene seis caras numeradas del 1 al 6. La suma de los números en las caras opuestas siempre es 7. Los números en tres ca",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/benjamin_6/q06.png",
+          "width": 703,
+          "height": 742,
+          "preview": "6. Hay cuatro lámparas en el aula, como se muestra en la imagen. Betty las mira desde abajo. ¿Qué ve Betty? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/benjamin_6/q07.png",
+          "width": 860,
+          "height": 621,
+          "preview": "7. En una plantilla, las líneas punteadas muestran dónde doblar y las líneas continuas muestran dónde cortar. ¿Cuál de las siguientes planti",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/benjamin_6/q08.png",
+          "width": 860,
+          "height": 218,
+          "preview": "8. Anthea quiere colocar varias calcomanías de la siguiente forma . Ella coloca una encima de la otra para formar la flor que se ve así: . L",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/benjamin_6/q09.png",
+          "width": 860,
+          "height": 101,
+          "preview": "9. Una pizza se corta en 8 porciones iguales. Max come un cuarto de la pizza y Grace se come un medio de lo que queda, ¿cuántas rebanadas so",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/benjamin_6/q10.png",
+          "width": 860,
+          "height": 438,
+          "preview": "10. La primera imagen muestra la cara de un canguro. La segunda imagen muestra lo que sucedió después de que el canguro se reflejara dos vec",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/benjamin_6/q11.png",
+          "width": 860,
+          "height": 327,
+          "preview": "11. Las visitas a las cuevas se realizan en vehículos donde caben 3 turistas. Los vehículos salen cada dos minutos y el recorrido dura 10 mi",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/benjamin_6/q12.png",
+          "width": 860,
+          "height": 416,
+          "preview": "12. ¿Qué opción muestra un corte que divide esta figura en dos partes idénticas? Las partes pueden estar invertidas. (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/benjamin_6/q13.png",
+          "width": 860,
+          "height": 102,
+          "preview": "13. Un reloj digital de 24 horas funciona correctamente, pero la posición de dos de sus dígitos está invertida. Actualmente, marca las 15:69",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/benjamin_6/q14.png",
+          "width": 860,
+          "height": 575,
+          "preview": "14. Lukas tiene una tira rectangular de papel. Un lado es blanco y el otro gris. En el lado blanco dibujó cinco líneas y dobló la tira a lo ",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/benjamin_6/q15.png",
+          "width": 860,
+          "height": 368,
+          "preview": "15. Los números 0, 1, 2, 3, 4, 5 y 6 se deben escribir en los círculos mostrados. Cada número debe colocarse en un círculo diferente, de mod",
+          "note": ""
+        },
+        {
+          "num": 16,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/benjamin_6/q16.png",
+          "width": 860,
+          "height": 438,
+          "preview": "16. Irene escribió los números del 1 al 16 en las celdas de una tira de papel, como se muestra. Luego dobló la tira por la mitad, como se mu",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/benjamin_6/q17.png",
+          "width": 860,
+          "height": 332,
+          "preview": "17. El trapecio de la izquierda tiene un perímetro de 22 cm. Cuatro de estos trapecios están unidos, sin superponerse, para formar el diseño",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/benjamin_6/q18.png",
+          "width": 860,
+          "height": 203,
+          "preview": "18. En la clase de matemática hay una caja con confites. Charles, Paul y Simon se turnan para sacar confites de la caja. Primero Charles sac",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/benjamin_6/q19.png",
+          "width": 860,
+          "height": 398,
+          "preview": "19. El cuadrado ABCD se divide en cuatro rectángulos grises idénticos, cuatro rectángulos blancos idénticos y un cuadrado negro, como se mue",
+          "note": ""
+        },
+        {
+          "num": 20,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/benjamin_6/q20.png",
+          "width": 860,
+          "height": 262,
+          "preview": "20. Un grupo de estudiantes tiene una caja de manzanas. Quieren repartirlas equitativamente. Observan que: • Si hubiera 80 manzanas más, cad",
+          "note": ""
+        },
+        {
+          "num": 21,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/benjamin_6/q21.png",
+          "width": 860,
+          "height": 389,
+          "preview": "21. Un detective intenta determinar la ruta que siguió el sospechoso. El sospechoso ofrece tres declaraciones diferentes: “Fui de Nueva York",
+          "note": ""
+        },
+        {
+          "num": 22,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/benjamin_6/q22.png",
+          "width": 860,
+          "height": 400,
+          "preview": "22. Las áreas de cuatro de las regiones sombreadas mostradas son iguales. ¿Cuál región sombreada tiene un área diferente? (A) (B) (C) (D) (E",
+          "note": ""
+        },
+        {
+          "num": 23,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/benjamin_6/q23.png",
+          "width": 860,
+          "height": 229,
+          "preview": "23. Cinco hermanos han plantado flores en una maceta en su balcón. Ahora las primeras flores están empezando a brotar. Las cinco macetas se ",
+          "note": ""
+        },
+        {
+          "num": 24,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/benjamin_6/q24.png",
+          "width": 860,
+          "height": 347,
+          "preview": "24. Julia tiene 9 bolas con un peso de 1 kg, 2 kg y así sucesivamente hasta 9 kg. Coloca coloca siete de ellas en una balanza de manera que ",
+          "note": ""
+        },
+        {
+          "num": 25,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/benjamin_6/q25.png",
+          "width": 860,
+          "height": 153,
+          "preview": "25. Flo tiene un candado con combinación de 4 dígitos del 0 al 9. Ha olvidado la combinación, pero recuerda que todos los dígitos son impare",
+          "note": ""
+        },
+        {
+          "num": 26,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/benjamin_6/q26.png",
+          "width": 860,
+          "height": 357,
+          "preview": "26. Renata quiere borrar algunos números de la tabla que aparece abajo, de manera que la suma de los números que quedaron en cada fila y en ",
+          "note": ""
+        },
+        {
+          "num": 27,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/benjamin_6/q27.png",
+          "width": 860,
+          "height": 343,
+          "preview": "27. En cada círculo se esconde un número que hace que los cálculos sean correctos. ¿Cuál es la suma de los números en círculos grises? (A) 1",
+          "note": ""
+        },
+        {
+          "num": 28,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/benjamin_6/q28.png",
+          "width": 860,
+          "height": 265,
+          "preview": "28. Las cinco tazas que se muestran son de Leonard, Rajesh, Amy, Penny y Sheldon, pero no sabemos cuál es cuál. Las agarraderas de las tazas",
+          "note": ""
+        },
+        {
+          "num": 29,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/benjamin_6/q29.png",
+          "width": 860,
+          "height": 431,
+          "preview": "29. Un patio de juegos con forma de cuadrado está dividido en 25 cuadritos pequeños. Estos cuadritos forman cinco regiones. Las regiones est",
+          "note": ""
+        },
+        {
+          "num": 30,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/benjamin_6/q30.png",
+          "width": 860,
+          "height": 102,
+          "preview": "30. Ali escribió todos los números del 1 al 7000 en orden, sin separarlos con espacios, comas ni ningún otro símbolo. ¿Cuántas veces aparece",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "cadet_7",
+      "category": "Cadete",
+      "title": "Cadete 7°",
+      "subtitle": "Sétimo Año · Secundaria",
+      "grade_tag": "7°",
+      "count": 30,
+      "duration_min": 75,
+      "accent": [
+        28,
+        166,
+        186
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/cadet_7/q01.png",
+          "width": 860,
+          "height": 437,
+          "preview": "1. El piso está hecho con cinco baldosas diferentes. Las baldosas están acomodadas siguiendo un patrón que se repite una y otra vez. Eva le ",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/cadet_7/q02.png",
+          "width": 860,
+          "height": 293,
+          "preview": "2. Sofía tiene dos tipos de figuras de papel, como se muestra en la imagen de la izquierda. ¿Cuántas figuras de papel necesita en total Sofí",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/cadet_7/q03.png",
+          "width": 860,
+          "height": 213,
+          "preview": "3. Un dado estándar tiene seis caras numeradas del 1 al 6. La suma de los números en las caras opuestas siempre es 7. Los números en tres ca",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/cadet_7/q04.png",
+          "width": 860,
+          "height": 218,
+          "preview": "4. Anthea quiere colocar varias calcomanías de la siguiente forma . Ella coloca una encima de la otra para formar la flor que se ve así: . L",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/cadet_7/q05.png",
+          "width": 860,
+          "height": 102,
+          "preview": "5. Una pizza se corta en 8 porciones iguales. Max come un cuarto de la pizza y Grace se come un medio de lo que queda, ¿cuántas rebanadas so",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/cadet_7/q06.png",
+          "width": 860,
+          "height": 430,
+          "preview": "6. La primera imagen muestra la cara de un canguro. La segunda imagen muestra lo que sucedió después de que el canguro se reflejara dos vece",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/cadet_7/q07.png",
+          "width": 860,
+          "height": 219,
+          "preview": "7. ¿En qué figura la parte sombreada tiene el área más grande? (A) (B) (C) (D) (E) Todas las figuras tienen la misma área sombreada.",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/cadet_7/q08.png",
+          "width": 860,
+          "height": 102,
+          "preview": "8. El año 2026 se llama “todo par” porque solo tiene dígitos pares. ¿Cuántos años pasarán antes de que sea el primer año “todo par” con todo",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/cadet_7/q09.png",
+          "width": 754,
+          "height": 721,
+          "preview": "9. El canguro observa la torre de veinte cajas, como se muestra. ¿Qué ve él? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/cadet_7/q10.png",
+          "width": 860,
+          "height": 153,
+          "preview": "10. Hay tres rutas diferentes de la ciudad A a la ciudad B. Hay cinco rutas diferentes de la ciudad B a la ciudad C. Alberto viaja de la ciu",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/cadet_7/q11.png",
+          "width": 860,
+          "height": 152,
+          "preview": "11. Las visitas a las cuevas se realizan en vehículos donde caben 3 turistas. Los vehículos salen cada dos minutos y el recorrido dura 10 mi",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/cadet_7/q12.png",
+          "width": 860,
+          "height": 101,
+          "preview": "12. Un reloj digital de 24 horas funciona correctamente, pero la posición de dos de sus dígitos está invertida. Actualmente, marca las 15:69",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/cadet_7/q13.png",
+          "width": 860,
+          "height": 400,
+          "preview": "13. Las áreas de cuatro de las regiones sombreadas mostradas son iguales. ¿Cuál región sombreada tiene un área diferente? (A) (B) (C) (D) (E",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/cadet_7/q14.png",
+          "width": 860,
+          "height": 346,
+          "preview": "14. Julia tiene 9 bolas con un peso de 1 kg, 2 kg y así sucesivamente hasta 9 kg. Coloca coloca siete de ellas en una balanza de manera que ",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/cadet_7/q15.png",
+          "width": 860,
+          "height": 265,
+          "preview": "15. Las cinco tazas que se muestran son de Leonard, Rajesh, Amy, Penny y Sheldon, pero no sabemos cuál es cuál. Las agarraderas de las tazas",
+          "note": ""
+        },
+        {
+          "num": 16,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/cadet_7/q16.png",
+          "width": 860,
+          "height": 256,
+          "preview": "16. Martín sostuvo un reloj digital frente a un espejo y notó que los números que se veían reflejados en el espejo mostraban una hora del dí",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/cadet_7/q17.png",
+          "width": 860,
+          "height": 162,
+          "preview": "17. Jo quiere colocar los números 2, 0, 2 y 6 en las casillas que se muestran □+ □ □−□con un número en cada casilla para calcular el resulta",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/cadet_7/q18.png",
+          "width": 860,
+          "height": 544,
+          "preview": "18. La imagen puede ser completada con cualquiera de las siguientes cinco piezas. ¿Con cuál pieza se puede ver la mayor cantidad de islas en",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/cadet_7/q19.png",
+          "width": 860,
+          "height": 98,
+          "preview": "19. ¿Cuál de los siguientes números no es la suma de dos o más números enteros positivos consecutivos? (A) 5 (B) 6 (C) 7 (D) 8 (E) 9",
+          "note": ""
+        },
+        {
+          "num": 20,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/cadet_7/q20.png",
+          "width": 860,
+          "height": 601,
+          "preview": "20. Ada usó una plantilla de papel para hacer la figura que se muestra. Las líneas punteadas en la plantilla muestran por dónde ella dobló e",
+          "note": ""
+        },
+        {
+          "num": 21,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/cadet_7/q21.png",
+          "width": 860,
+          "height": 517,
+          "preview": "21. En el dibujo se muestra un mapa de una parte de Kangarooville, donde las áreas blancas representan las calles. Las reglas de Kangaroovil",
+          "note": ""
+        },
+        {
+          "num": 22,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/cadet_7/q22.png",
+          "width": 860,
+          "height": 437,
+          "preview": "22. Mirko el ratón tiene tres bloques de queso de diferentes tamaños, cada uno hecho con Él se comió el 40 % del cubitos del mismo tamaño, c",
+          "note": ""
+        },
+        {
+          "num": 23,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/cadet_7/q23.png",
+          "width": 860,
+          "height": 173,
+          "preview": "23. Cinco duendes jóvenes y un duende mayor viven en un bosque mágico. Cada duende joven come seis cerezas al día. Cada día, el duende mayor",
+          "note": ""
+        },
+        {
+          "num": 24,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/cadet_7/q24.png",
+          "width": 860,
+          "height": 293,
+          "preview": "24. ¿Cuál es la suma de todos los ángulos sombreados? (A) 180◦ (B) 240◦ (C) 270◦ (D) 360◦ (E) 450◦",
+          "note": ""
+        },
+        {
+          "num": 25,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/cadet_7/q25.png",
+          "width": 823,
+          "height": 621,
+          "preview": "25. La figura muestra una plantilla que se puede doblar para formar un cubo. ¿Cuál de las siguientes opciones muestra el cubo ya doblado? (A",
+          "note": ""
+        },
+        {
+          "num": 26,
+          "points": 5,
+          "answer": "A",
+          "image": "questions/cadet_7/q26.png",
+          "width": 860,
+          "height": 266,
+          "preview": "26. En la suma dada, cada letra utilizada representa un solo dígito y diferentes letras repre- sentan dígitos diferentes. ¿Cuál es el valor ",
+          "note": ""
+        },
+        {
+          "num": 27,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/cadet_7/q27.png",
+          "width": 860,
+          "height": 173,
+          "preview": "27. Tengo dos relojes viejos: el de mi abuelo y el de mi padre. El de mi abuelo se atrasa 5 minutos cada hora, y el de mi padre se adelanta ",
+          "note": ""
+        },
+        {
+          "num": 28,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/cadet_7/q28.png",
+          "width": 860,
+          "height": 346,
+          "preview": "28. El rectángulo que se muestra está dividido en seis partes rectangulares. Se dan las áreas de cinco de esas partes. ¿Cuál es el área de l",
+          "note": ""
+        },
+        {
+          "num": 29,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/cadet_7/q29.png",
+          "width": 860,
+          "height": 336,
+          "preview": "29. El triángulo A′BC′ se obtiene rotando el triángulo ABC alrededor del vértice B. Los puntos C, A′ y C′ se encuentran en una línea recta, ",
+          "note": ""
+        },
+        {
+          "num": 30,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/cadet_7/q30.png",
+          "width": 860,
+          "height": 148,
+          "preview": "30. Un cubo grande de lado 4 está formado por cubitos pequeños de lado 1. ¿Cuál es la menor cantidad de cubitos que se deben quitar del cubo",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "cadet_8",
+      "category": "Cadete",
+      "title": "Cadete 8°",
+      "subtitle": "Octavo Año · Secundaria",
+      "grade_tag": "8°",
+      "count": 30,
+      "duration_min": 75,
+      "accent": [
+        56,
+        132,
+        212
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/cadet_8/q01.png",
+          "width": 860,
+          "height": 219,
+          "preview": "1. ¿En qué figura la parte sombreada tiene el área más grande? (A) (B) (C) (D) (E) Todas las figuras tienen la misma área sombreada.",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/cadet_8/q02.png",
+          "width": 860,
+          "height": 102,
+          "preview": "2. El año 2026 se llama “todo par” porque solo tiene dígitos pares. ¿Cuántos años pasarán antes de que sea el primer año “todo par” con todo",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/cadet_8/q03.png",
+          "width": 753,
+          "height": 721,
+          "preview": "3. El canguro observa la torre de veinte cajas, como se muestra. ¿Qué ve él? (A) (B) (C) (D) (E)",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/cadet_8/q04.png",
+          "width": 860,
+          "height": 153,
+          "preview": "4. Hay tres rutas diferentes de la ciudad A a la ciudad B. Hay cinco rutas diferentes de la ciudad B a la ciudad C. Alberto viaja de la ciud",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/cadet_8/q05.png",
+          "width": 860,
+          "height": 256,
+          "preview": "5. Martín sostuvo un reloj digital frente a un espejo y notó que los números que se veían reflejados en el espejo mostraban una hora del día",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/cadet_8/q06.png",
+          "width": 860,
+          "height": 162,
+          "preview": "6. Jo quiere colocar los números 2, 0, 2 y 6 en las casillas que se muestran □+ □ □−□con un número en cada casilla para calcular el resultad",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/cadet_8/q07.png",
+          "width": 860,
+          "height": 545,
+          "preview": "7. La imagen puede ser completada con cualquiera de las siguientes cinco piezas. ¿Con cuál pieza se puede ver la mayor cantidad de islas en ",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/cadet_8/q08.png",
+          "width": 860,
+          "height": 98,
+          "preview": "8. ¿Cuál de los siguientes números no es la suma de dos o más números enteros positivos consecutivos? (A) 5 (B) 6 (C) 7 (D) 8 (E) 9",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/cadet_8/q09.png",
+          "width": 860,
+          "height": 601,
+          "preview": "9. Ada usó una plantilla de papel para hacer la figura que se muestra. Las líneas punteadas en la plantilla muestran por dónde ella dobló el",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/cadet_8/q10.png",
+          "width": 860,
+          "height": 358,
+          "preview": "10. Cuatro asientos en fila, numerados del 1 al 4 de izquierda a derecha, están ocupados por Andi, Budi, Citra y Dira, pero no en ese orden,",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/cadet_8/q11.png",
+          "width": 860,
+          "height": 517,
+          "preview": "11. En el dibujo se muestra un mapa de una parte de Kangarooville, donde las áreas blancas representan las calles. Las reglas de Kangaroovil",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/cadet_8/q12.png",
+          "width": 860,
+          "height": 244,
+          "preview": "12. Mi taza tiene los números del 1 al 9. Mi taza se puede ver en cuatro de las siguientes imágenes. ¿Cuál imagen muestra una taza diferente",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/cadet_8/q13.png",
+          "width": 860,
+          "height": 127,
+          "preview": "13. Mariam tiene 13 dólares menos que la cantidad total que tienen Ria y Emma. Ria tiene 5 dólares más que la cantidad total que tienen Emma",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/cadet_8/q14.png",
+          "width": 860,
+          "height": 437,
+          "preview": "14. Mirko el ratón tiene tres bloques de queso de diferentes tamaños, cada uno hecho con Él se comió el 40 % del cubitos del mismo tamaño, c",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/cadet_8/q15.png",
+          "width": 860,
+          "height": 173,
+          "preview": "15. Cinco duendes jóvenes y un duende mayor viven en un bosque mágico. Cada duende joven come seis cerezas al día. Cada día, el duende mayor",
+          "note": ""
+        },
+        {
+          "num": 16,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/cadet_8/q16.png",
+          "width": 860,
+          "height": 293,
+          "preview": "16. ¿Cuál es la suma de todos los ángulos sombreados? (A) 180◦ (B) 240◦ (C) 270◦ (D) 360◦ (E) 450◦",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/cadet_8/q17.png",
+          "width": 860,
+          "height": 198,
+          "preview": "17. En mi clase hay más de 23 alumnos, pero menos de 29. A todos les gusta al menos una de estas dos materias: Matemáticas o Francés. El dob",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/cadet_8/q18.png",
+          "width": 860,
+          "height": 148,
+          "preview": "18. El dígito de las unidades de un número es 1. Julio quita ese dígito y obtiene un número nuevo que es 2026 menor que el número original. ",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/cadet_8/q19.png",
+          "width": 823,
+          "height": 620,
+          "preview": "19. La figura muestra una plantilla que se puede doblar para formar un cubo. ¿Cuál de las siguientes opciones muestra el cubo ya doblado? (A",
+          "note": ""
+        },
+        {
+          "num": 20,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/cadet_8/q20.png",
+          "width": 860,
+          "height": 266,
+          "preview": "20. En la suma dada, cada letra utilizada representa un solo dígito y diferentes letras repre- sentan dígitos diferentes. ¿Cuál es el valor ",
+          "note": ""
+        },
+        {
+          "num": 21,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/cadet_8/q21.png",
+          "width": 860,
+          "height": 353,
+          "preview": "21. Una figura está formada por cinco cuadrados que se tocan, con áreas de 1 m2, 4 m2, 9 m2, 16 m2 y 25 m2 en cierto orden, cuyas bases se e",
+          "note": ""
+        },
+        {
+          "num": 22,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/cadet_8/q22.png",
+          "width": 860,
+          "height": 173,
+          "preview": "22. Tengo dos relojes viejos: el de mi abuelo y el de mi padre. El de mi abuelo se atrasa 5 minutos cada hora, y el de mi padre se adelanta ",
+          "note": ""
+        },
+        {
+          "num": 23,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/cadet_8/q23.png",
+          "width": 860,
+          "height": 346,
+          "preview": "23. El rectángulo que se muestra está dividido en seis partes rectangulares. Se dan las áreas de cinco de esas partes. ¿Cuál es el área de l",
+          "note": ""
+        },
+        {
+          "num": 24,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/cadet_8/q24.png",
+          "width": 860,
+          "height": 173,
+          "preview": "24. Anna, Bea y Cili fueron a una librería para comprar lapiceros y reglas. Cada una compró exactamente 10 artículos en total. Anna compró e",
+          "note": ""
+        },
+        {
+          "num": 25,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/cadet_8/q25.png",
+          "width": 860,
+          "height": 336,
+          "preview": "25. El triángulo A′BC′ se obtiene rotando el triángulo ABC alrededor del vértice B. Los puntos C, A′ y C′ se encuentran en una línea recta, ",
+          "note": ""
+        },
+        {
+          "num": 26,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/cadet_8/q26.png",
+          "width": 860,
+          "height": 148,
+          "preview": "26. Un cubo grande de lado 4 está formado por cubitos pequeños de lado 1. ¿Cuál es la menor cantidad de cubitos que se deben quitar del cubo",
+          "note": ""
+        },
+        {
+          "num": 27,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/cadet_8/q27.png",
+          "width": 849,
+          "height": 234,
+          "preview": "27. ¿Cuántas de las cuatro afirmaciones siguientes son verdaderas? (1) Exactamente dos de las afirmaciones son falsas. (2) Esta afirmación e",
+          "note": ""
+        },
+        {
+          "num": 28,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/cadet_8/q28.png",
+          "width": 860,
+          "height": 128,
+          "preview": "28. Deindra quiere acomodar los cinco números 1, 2, 3, 4 y 5 en una fila, de manera que el último número sea impar y que la suma de cualquie",
+          "note": ""
+        },
+        {
+          "num": 29,
+          "points": 5,
+          "answer": "A",
+          "image": "questions/cadet_8/q29.png",
+          "width": 860,
+          "height": 443,
+          "preview": "29. Bernhard quiere dibujar un pentágono ABCDE con diagonal AD, donde EA = ED y AB = CD. Quiere que AD sea paralelo a BC. Desafortunadamente",
+          "note": ""
+        },
+        {
+          "num": 30,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/cadet_8/q30.png",
+          "width": 860,
+          "height": 280,
+          "preview": "30. Anna, Elsa y su madre juegan a un juego de razonamiento. Su madre elige un dulce de las opciones que se muestran a continuación. Le indi",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "junior_9",
+      "category": "Junior",
+      "title": "Junior 9°",
+      "subtitle": "Noveno Año · Secundaria",
+      "grade_tag": "9°",
+      "count": 30,
+      "duration_min": 75,
+      "accent": [
+        218,
+        86,
+        62
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/junior_9/q01.png",
+          "width": 860,
+          "height": 219,
+          "preview": "1. ¿En qué figura la parte sombreada tiene el área más grande? (A) (B) (C) (D) (E) Todas las figuras tienen la misma área sombreada.",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/junior_9/q02.png",
+          "width": 860,
+          "height": 162,
+          "preview": "2. Jo quiere colocar los números 2, 0, 2 y 6 en las casillas que se muestran □+ □ □−□con un número en cada casilla para calcular el resultad",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/junior_9/q03.png",
+          "width": 860,
+          "height": 545,
+          "preview": "3. La imagen puede ser completada con cualquiera de las siguientes cinco piezas. ¿Con cuál pieza se puede ver la mayor cantidad de islas en ",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/junior_9/q04.png",
+          "width": 860,
+          "height": 97,
+          "preview": "4. ¿Cuál de los siguientes números no es la suma de dos o más números enteros positivos consecutivos? (A) 5 (B) 6 (C) 7 (D) 8 (E) 9",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/junior_9/q05.png",
+          "width": 860,
+          "height": 605,
+          "preview": "5. Ada usó una plantilla de papel para hacer la figura que se muestra. Las líneas punteadas en la plantilla muestran por dónde ella dobló el",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/junior_9/q06.png",
+          "width": 860,
+          "height": 520,
+          "preview": "6. En el dibujo se muestra un mapa de una parte de Kangarooville, donde las áreas blancas representan las calles. Las reglas de Kangaroovill",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/junior_9/q07.png",
+          "width": 860,
+          "height": 83,
+          "preview": "7. ¿Cuál de estas expresiones tiene el valor más pequeño? (A) 202 ÷ 6 (D) 202 −6 (E) 20 × 26 (B) 202.6 (C) 20 + 26",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/junior_9/q08.png",
+          "width": 860,
+          "height": 129,
+          "preview": "8. Un número palindrómico es un número que se lee igual de izquierda a derecha que de derecha a izquierda. En una fecha reciente, escrita en",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/junior_9/q09.png",
+          "width": 860,
+          "height": 101,
+          "preview": "9. Emilia tenía 19 ciruelas. Durante la cena, cada uno de los cinco miembros de su familia comió 3 o 4 ciruelas. ¿Cuántas personas comieron ",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/junior_9/q10.png",
+          "width": 860,
+          "height": 127,
+          "preview": "10. El número del año 2026 tiene las siguientes dos propiedades: dos de sus cuatro dígitos son iguales y la suma de sus dígitos es 10. ¿Cuán",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/junior_9/q11.png",
+          "width": 860,
+          "height": 245,
+          "preview": "11. Mi taza tiene los números del 1 al 9. Mi taza se puede ver en cuatro de las siguientes imágenes. ¿Cuál imagen muestra una taza diferente",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 4,
+          "answer": "E",
+          "image": "questions/junior_9/q12.png",
+          "width": 860,
+          "height": 429,
+          "preview": "12. Mirko el ratón tiene tres bloques de queso de diferentes tamaños, cada uno hecho con Él se comió el 40 % del cubitos del mismo tamaño, c",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/junior_9/q13.png",
+          "width": 823,
+          "height": 621,
+          "preview": "13. La figura muestra una plantilla que se puede doblar para formar un cubo. ¿Cuál de las siguientes opciones muestra el cubo ya doblado? (A",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/junior_9/q14.png",
+          "width": 860,
+          "height": 399,
+          "preview": "14. Ale dibuja un triángulo equilátero PQR. El punto S es el punto medio de PR. Se traza una línea paralela a la base, PR, que pasa por el p",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/junior_9/q15.png",
+          "width": 860,
+          "height": 97,
+          "preview": "15. Abdul escribe un número de 7 dígitos, 193391a. Su número es divisible por 6. ¿Cuál es el valor de a? (A) 0 (B) 2 (C) 4 (D) 6 (E) 8",
+          "note": ""
+        },
+        {
+          "num": 16,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/junior_9/q16.png",
+          "width": 860,
+          "height": 86,
+          "preview": "16. ¿Cuál es el valor de la expresión (1 −2) −(3 −4) −(5 −6) −. . . −(2025 −2026)? (A) −1013 (B) −1011 (C) 1011 (D) 1013 (E) 2024",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/junior_9/q17.png",
+          "width": 860,
+          "height": 256,
+          "preview": "17. Cristina quiere escribir los números 1, 2, 3, 4, 5, 6 y 7 en las casillas del diagrama. Ya ha escrito dos números, como se muestra. Quie",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/junior_9/q18.png",
+          "width": 860,
+          "height": 353,
+          "preview": "18. La figura muestra un triángulo equilátero y tres arcos, cada uno centrado en un vértice diferente del triángulo y con un radio igual a l",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/junior_9/q19.png",
+          "width": 860,
+          "height": 152,
+          "preview": "19. Una granjera tiene perros, ovejas, cabras, cerdos y gallinas en su granja. Hay más gallinas que cerdos, más cerdos que cabras, más cabra",
+          "note": ""
+        },
+        {
+          "num": 20,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/junior_9/q20.png",
+          "width": 860,
+          "height": 178,
+          "preview": "20. Tras una excursión de un día por las Tierras Altas de Escocia, cinco excursionistas quedaron cubiertos de picaduras de mosquito. Sufrier",
+          "note": ""
+        },
+        {
+          "num": 21,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/junior_9/q21.png",
+          "width": 860,
+          "height": 324,
+          "preview": "21. En este acertijo, los números primos 2, 3, 5, 7, 11 y 13 deben escribirse en los hexágonos blancos. Los números en los hexágonos blancos",
+          "note": ""
+        },
+        {
+          "num": 22,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/junior_9/q22.png",
+          "width": 860,
+          "height": 102,
+          "preview": "22. Quince puntos están equidistantes alrededor de un círculo. ¿Cuántos polígonos regulares se pueden dibujar seleccionando los vértices de ",
+          "note": ""
+        },
+        {
+          "num": 23,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/junior_9/q23.png",
+          "width": 860,
+          "height": 417,
+          "preview": "23. Seis gusanos habitaron un viejo cubo de madera compuesto por pequeños cubos idénticos. Cada uno perforó un túnel que lo atravesaba por c",
+          "note": ""
+        },
+        {
+          "num": 24,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/junior_9/q24.png",
+          "width": 860,
+          "height": 324,
+          "preview": "24. Valeria quiere llenar cada celda con el número −1 o +1. Excepto por los números de la fila inferior, el número de cada celda es igual al",
+          "note": ""
+        },
+        {
+          "num": 25,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/junior_9/q25.png",
+          "width": 860,
+          "height": 330,
+          "preview": "25. El diagrama muestra una figura con diez ángulos iguales marcados. ¿Cuál es el tamaño de cada uno de estos ángulos? (A) 96◦ (B) 105◦ (C) ",
+          "note": ""
+        },
+        {
+          "num": 26,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/junior_9/q26.png",
+          "width": 860,
+          "height": 330,
+          "preview": "26. Cinco chicos —Alan, Ben, Carl, David y Ernest— participaron en una carrera de una milla. Uno de ellos no terminó la carrera y los demás ",
+          "note": ""
+        },
+        {
+          "num": 27,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/junior_9/q27.png",
+          "width": 860,
+          "height": 313,
+          "preview": "27. El diagrama muestra cómo cambia la profundidad del agua en una botella al voltearla. La capacidad de la botella es de 4,5 litros y toda ",
+          "note": ""
+        },
+        {
+          "num": 28,
+          "points": 5,
+          "answer": "A",
+          "image": "questions/junior_9/q28.png",
+          "width": 860,
+          "height": 326,
+          "preview": "28. En el diagrama, ABCD y DCEF son rectángulos congruentes y O es el centro del rectángulo DCEF. ¿Qué fracción del área del rectángulo ABEF",
+          "note": ""
+        },
+        {
+          "num": 29,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/junior_9/q29.png",
+          "width": 860,
+          "height": 367,
+          "preview": "29. Jacob quiere colocar los números del 1 al 10 en las casillas de esta cuadrícula en forma de K. Quiere que la suma de los números en cada",
+          "note": ""
+        },
+        {
+          "num": 30,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/junior_9/q30.png",
+          "width": 860,
+          "height": 153,
+          "preview": "30. En la primera ronda de un torneo de ajedrez, cada jugador juega contra todos los demás Cada jugador recibe 3, 1 o −1 puntos, respectivam",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "junior_10y11",
+      "category": "Junior",
+      "title": "Junior 10°–11°",
+      "subtitle": "Décimo y Undécimo · Prepa",
+      "grade_tag": "10–11°",
+      "count": 30,
+      "duration_min": 75,
+      "accent": [
+        196,
+        148,
+        28
+      ],
+      "questions": [
+        {
+          "num": 1,
+          "points": 3,
+          "answer": "A",
+          "image": "questions/junior_10y11/q01.png",
+          "width": 860,
+          "height": 83,
+          "preview": "1. ¿Cuál de estas expresiones tiene el valor más pequeño? (A) 202 ÷ 6 (D) 202 −6 (E) 20 × 26 (B) 202.6 (C) 20 + 26",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/junior_10y11/q02.png",
+          "width": 860,
+          "height": 129,
+          "preview": "2. Un número palindrómico es un número que se lee igual de izquierda a derecha que de derecha a izquierda. En una fecha reciente, escrita en",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/junior_10y11/q03.png",
+          "width": 860,
+          "height": 101,
+          "preview": "3. Emilia tenía 19 ciruelas. Durante la cena, cada uno de los cinco miembros de su familia comió 3 o 4 ciruelas. ¿Cuántas personas comieron ",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "points": 3,
+          "answer": "E",
+          "image": "questions/junior_10y11/q04.png",
+          "width": 860,
+          "height": 127,
+          "preview": "4. El número del año 2026 tiene las siguientes dos propiedades: dos de sus cuatro dígitos son iguales y la suma de sus dígitos es 10. ¿Cuánt",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "points": 3,
+          "answer": "D",
+          "image": "questions/junior_10y11/q05.png",
+          "width": 860,
+          "height": 399,
+          "preview": "5. Ale dibuja un triángulo equilátero PQR. El punto S es el punto medio de PR. Se traza una línea paralela a la base, PR, que pasa por el pu",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/junior_10y11/q06.png",
+          "width": 860,
+          "height": 97,
+          "preview": "6. Abdul escribe un número de 7 dígitos, 193391a. Su número es divisible por 6. ¿Cuál es el valor de a? (A) 0 (B) 2 (C) 4 (D) 6 (E) 8",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/junior_10y11/q07.png",
+          "width": 860,
+          "height": 86,
+          "preview": "7. ¿Cuál es el valor de la expresión (1 −2) −(3 −4) −(5 −6) −. . . −(2025 −2026)? (A) −1013 (B) −1011 (C) 1011 (D) 1013 (E) 2024",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/junior_10y11/q08.png",
+          "width": 860,
+          "height": 256,
+          "preview": "8. Cristina quiere escribir los números 1, 2, 3, 4, 5, 6 y 7 en las casillas del diagrama. Ya ha escrito dos números, como se muestra. Quier",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "points": 3,
+          "answer": "C",
+          "image": "questions/junior_10y11/q09.png",
+          "width": 860,
+          "height": 353,
+          "preview": "9. La figura muestra un triángulo equilátero y tres arcos, cada uno centrado en un vértice diferente del triángulo y con un radio igual a la",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "points": 3,
+          "answer": "B",
+          "image": "questions/junior_10y11/q10.png",
+          "width": 860,
+          "height": 152,
+          "preview": "10. Una granjera tiene perros, ovejas, cabras, cerdos y gallinas en su granja. Hay más gallinas que cerdos, más cerdos que cabras, más cabra",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/junior_10y11/q11.png",
+          "width": 860,
+          "height": 178,
+          "preview": "11. Tras una excursión de un día por las Tierras Altas de Escocia, cinco excursionistas quedaron cubiertos de picaduras de mosquito. Sufrier",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/junior_10y11/q12.png",
+          "width": 860,
+          "height": 318,
+          "preview": "12. En este acertijo, los números primos 2, 3, 5, 7, 11 y 13 deben escribirse en los hexágonos blancos. Los números en los hexágonos blancos",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/junior_10y11/q13.png",
+          "width": 860,
+          "height": 102,
+          "preview": "13. Quince puntos están equidistantes alrededor de un círculo. ¿Cuántos polígonos regulares se pueden dibujar seleccionando los vértices de ",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/junior_10y11/q14.png",
+          "width": 860,
+          "height": 411,
+          "preview": "14. Seis gusanos habitaron un viejo cubo de madera compuesto por pequeños cubos idénticos. Cada uno perforó un túnel que lo atravesaba por c",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "points": 4,
+          "answer": "B",
+          "image": "questions/junior_10y11/q15.png",
+          "width": 860,
+          "height": 316,
+          "preview": "15. Valeria quiere llenar cada celda con el número −1 o +1. Excepto por los números de la fila inferior, el número de cada celda es igual al",
+          "note": ""
+        },
+        {
+          "num": 16,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/junior_10y11/q16.png",
+          "width": 860,
+          "height": 331,
+          "preview": "16. El diagrama muestra una figura con diez ángulos iguales marcados. ¿Cuál es el tamaño de cada uno de estos ángulos? (A) 96◦ (B) 105◦ (C) ",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "points": 4,
+          "answer": "C",
+          "image": "questions/junior_10y11/q17.png",
+          "width": 860,
+          "height": 330,
+          "preview": "17. Cinco chicos —Alan, Ben, Carl, David y Ernest— participaron en una carrera de una milla. Uno de ellos no terminó la carrera y los demás ",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/junior_10y11/q18.png",
+          "width": 860,
+          "height": 327,
+          "preview": "18. El diagrama muestra cómo cambia la profundidad del agua en una botella al voltearla. La capacidad de la botella es de 4,5 litros y toda ",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "points": 4,
+          "answer": "A",
+          "image": "questions/junior_10y11/q19.png",
+          "width": 860,
+          "height": 340,
+          "preview": "19. En el diagrama, ABCD y DCEF son rectángulos congruentes y O es el centro del rectángulo DCEF. ¿Qué fracción del área del rectángulo ABEF",
+          "note": ""
+        },
+        {
+          "num": 20,
+          "points": 4,
+          "answer": "D",
+          "image": "questions/junior_10y11/q20.png",
+          "width": 860,
+          "height": 382,
+          "preview": "20. Jacob quiere colocar los números del 1 al 10 en las casillas de esta cuadrícula en forma de K. Quiere que la suma de los números en cada",
+          "note": ""
+        },
+        {
+          "num": 21,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/junior_10y11/q21.png",
+          "width": 860,
+          "height": 153,
+          "preview": "21. En la primera ronda de un torneo de ajedrez, cada jugador juega contra todos los demás Cada jugador recibe 3, 1 o −1 puntos, respectivam",
+          "note": ""
+        },
+        {
+          "num": 22,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/junior_10y11/q22.png",
+          "width": 860,
+          "height": 418,
+          "preview": "22. El diagrama muestra un círculo grande de radio 10 y nueve círculos más pequeños, cada uno tangente a otros dos círculos pequeños y tambi",
+          "note": ""
+        },
+        {
+          "num": 23,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/junior_10y11/q23.png",
+          "width": 860,
+          "height": 102,
+          "preview": "23. Para dos enteros no negativos a y b, la igualdad ab −ab = 2026 es verdadera. ¿Cuál es el valor de a + b? (A) 10 (B) 13 (C) 15 (D) 1013 (",
+          "note": ""
+        },
+        {
+          "num": 24,
+          "points": 5,
+          "answer": "E",
+          "image": "questions/junior_10y11/q24.png",
+          "width": 860,
+          "height": 458,
+          "preview": "24. Amber conduce su bicicleta a través de un pequeño charco, como se muestra en la imagen de abajo. ¿Cómo podría ser la huella que deja la ",
+          "note": ""
+        },
+        {
+          "num": 25,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/junior_10y11/q25.png",
+          "width": 860,
+          "height": 411,
+          "preview": "25. En el diagrama, que no está dibujado a escala, se muestran dos hexágonos regulares con lados de 60. El hexágono de la derecha se creó de",
+          "note": ""
+        },
+        {
+          "num": 26,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/junior_10y11/q26.png",
+          "width": 860,
+          "height": 102,
+          "preview": "26. Ron tiene ocho palos con longitudes enteras distintas, y tres de ellos no pueden formar un triángulo. ¿Cuál es la longitud más corta pos",
+          "note": ""
+        },
+        {
+          "num": 27,
+          "points": 5,
+          "answer": "C",
+          "image": "questions/junior_10y11/q27.png",
+          "width": 860,
+          "height": 377,
+          "preview": "27. Sea ABCDEF un hexágono regular y ABGH y BCIJ cuadrados dentro del hexágono, como se muestra. Sea P el punto de intersección de los segme",
+          "note": ""
+        },
+        {
+          "num": 28,
+          "points": 5,
+          "answer": "D",
+          "image": "questions/junior_10y11/q28.png",
+          "width": 860,
+          "height": 373,
+          "preview": "28. Se dibujan dos cuerdas perpendiculares en un círculo de 12 cm de radio, dividiendo el círculo en cuatro regiones, como se indica en el d",
+          "note": ""
+        },
+        {
+          "num": 29,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/junior_10y11/q29.png",
+          "width": 860,
+          "height": 152,
+          "preview": "29. Charles y Paul se turnan para sacar caramelos de una caja: Charles toma 1, luego Paul toma 2, luego Charles toma 3, luego Paul toma 4, y",
+          "note": ""
+        },
+        {
+          "num": 30,
+          "points": 5,
+          "answer": "B",
+          "image": "questions/junior_10y11/q30.png",
+          "width": 860,
+          "height": 361,
+          "preview": "30. Ann coloca los dígitos 1, 2, . . . , 9 en un círculo en orden. Ella lee tres dígitos adyacentes en sentido horario para formar un número",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

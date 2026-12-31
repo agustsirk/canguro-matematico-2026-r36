@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+save_canguro2026.json
+save_canguro2026.json.tmp
+log.txt
+diplomas/
+tmp_screenshots/
